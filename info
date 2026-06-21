@@ -1,0 +1,248 @@
+{
+  "uuid": "6cb3651b75b971682b0f1edc6d1ef27c",
+  "path": "Offline/waterflow",
+  "name": "waterflow",
+  "content": "",
+  "created_at": "2026-06-14 14:18:32",
+  "updated_at": "2026-06-15 16:49:22",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "9950f1224072488ad3a1e1fe8c17ed1a",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "3c41b692df0b445e800a5281b65625b8": 1,
+        "d7ac45738c884d24b5c9c0a7f557790b": 1,
+        "a39f40cff7f64fcd86eb61f5dfc0bd4f": 2,
+        "efffc24e768b4ae69d39f2edda2e269a": 12,
+        "da2f0cd7ff0b4fed903d1d8df650b3e9": 1,
+        "42572ee0494b4ec9a55544d21957443a": 1,
+        "5cbe824183374fac8e4c1ae848199ce3": 10
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "0.1u",
+          2,
+          "C1206",
+          "C1,C2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "MX128-2.54-02P-GN01-CU-Y-A",
+          1,
+          "CONN-TH_2P-P2.54_MX128-2.54-GN01-02P-CU-Y-A",
+          "CN1",
+          {
+            "Manufacturer Part": "MX128-2.54-02P-GN01-Cu-Y-A",
+            "Manufacturer": "MAX(迈旭)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5188442"
+          }
+        ],
+        [
+          "LED-0603_R",
+          10,
+          "LED-TH_BD3.0_RED",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "1k",
+          12,
+          "R1206",
+          "R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "R_3296W_US",
+          1,
+          "RES-ADJ-TH_3296W",
+          "RP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "NE555",
+          1,
+          "NSOIC-8_L4.9-W3.9-P1.27-LS6.1-BL",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "CD4017BM96",
+          1,
+          "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+          "U2",
+          {
+            "Manufacturer Part": "CD4017BM96",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C11349"
+          }
+        ]
+      ],
+      "updateTime": 1781502815,
+      "createTime": 1781426913,
+      "histories": [],
+      "created_at": "2026-06-14 14:18:33",
+      "updated_at": "2026-06-15 11:23:35"
+    },
+    {
+      "uuid": "917fca9edc03301767809c9899845094",
+      "puuid": "6cb3651b75b971682b0f1edc6d1ef27c",
+      "title": "PCB_waterflow",
+      "filename": "PCB_waterflow.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "8e9b1be4bcb6420dbd1d09bf04b02792": 12,
+        "7bdec8012728462a85919a4d0d033579": 2,
+        "e82cff493bd142bdad6866f028f74b79": 1,
+        "5e404972447a403ca43a83aeb15e254e": 1,
+        "d70396c66eff4bbda634eac271c4d671": 1,
+        "bec79a4ea65a4f65ba290a03b598a762": 10,
+        "5cafa9ae5a9e4b2ab529c9f08b47eb94": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "0.1u",
+          2,
+          "C1206",
+          "C1,C2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "MX128-2.54-02P-GN01-CU-Y-A",
+          1,
+          "CONN-TH_2P-P2.54_MX128-2.54-GN01-02P-CU-Y-A",
+          "CN1",
+          {
+            "Manufacturer Part": "MX128-2.54-02P-GN01-Cu-Y-A",
+            "Manufacturer": "MAX(迈旭)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5188442"
+          }
+        ],
+        [
+          "LED-0603_R",
+          10,
+          "LED0603_RED",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "1k",
+          12,
+          "R1206",
+          "R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "R_3296W_US",
+          1,
+          "RES-ADJ-TH_3296W",
+          "RP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "NE555",
+          1,
+          "NSOIC-8_L4.9-W3.9-P1.27-LS6.1-BL",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "CD4017BM96",
+          1,
+          "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+          "U2",
+          {
+            "Manufacturer Part": "CD4017BM96",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C11349"
+          }
+        ]
+      ],
+      "updateTime": 1781522362,
+      "createTime": 1781434938,
+      "histories": [],
+      "created_at": "2026-06-14 16:32:18",
+      "updated_at": "2026-06-15 16:49:22"
+    }
+  ],
+  "sort": [],
+  "title": "waterflow",
+  "foldername": "waterflow",
+  "schfilename": "waterflow.json",
+  "schfilemtime": 1781502815276
+}
